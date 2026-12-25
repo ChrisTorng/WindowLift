@@ -1,5 +1,9 @@
 # WindowLift
 
+![Project preview](docs/project-preview.webp)
+
+Actual application settings rendered in an isolated Windows WPF session.
+
 Keep oversized Windows dialogs usable by adjusting their **vertical position and height only**. Requires Windows 10/11 and .NET 10 SDK for development; the self-contained x64 build is available from [Actions](https://github.com/ChrisTorng/WindowLift/actions).
 
 ```powershell
